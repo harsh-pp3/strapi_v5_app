@@ -1,0 +1,70 @@
+{
+  "kind": "collectionType",
+  "collectionName": "github_html_files",
+  "info": {
+    "singularName": "github-html-file",
+    "pluralName": "github-html-files",
+    "displayName": "GitHub HTML File"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "fileName": {
+      "type": "string",
+      "required": true
+    },
+    "filePath": {
+      "type": "string",
+      "required": true
+    },
+    "repositoryName": {
+      "type": "string",
+      "required": true
+    },
+    "owner": {
+      "type": "string",
+      "required": true
+    },
+    "sha": {
+      "type": "string"
+    },
+    "htmlTitle": {
+      "type": "string"
+    },
+    "metaDescription": {
+      "type": "text"
+    },
+    "metaKeywords": {
+      "type": "string"
+    },
+    "robotsTag": {
+      "type": "string"
+    },
+    "authorMetaTag": {
+      "type": "string"
+    },
+    "publisherMetaTag": {
+      "type": "string"
+    },
+    "canonicalURL": {
+      "type": "string"
+    },
+    "bodyContent": {
+      "type": "richtext"
+    },
+    "lastSynced": {
+      "type": "datetime"
+    },
+    "repository": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::github-repository.github-repository",
+      "inversedBy": "htmlFiles"
+    }
+  }
+}

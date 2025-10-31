@@ -1,0 +1,9 @@
+Run this command in your terminal with Node 20:
+
+npm install @ckeditor/strapi-plugin-ckeditor
+
+Then add to config/plugins.ts:
+
+'ckeditor': {
+  enabled: true,
+},

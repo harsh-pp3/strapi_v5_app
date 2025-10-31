@@ -1,0 +1,41 @@
+{
+  "kind": "collectionType",
+  "collectionName": "github_repositories",
+  "info": {
+    "singularName": "github-repository",
+    "pluralName": "github-repositories",
+    "displayName": "GitHub Repository"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "owner": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "url": {
+      "type": "string"
+    },
+    "lastSynced": {
+      "type": "datetime"
+    },
+    "fileCount": {
+      "type": "integer",
+      "default": 0
+    },
+    "htmlFiles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::github-html-file.github-html-file",
+      "mappedBy": "repository"
+    }
+  }
+}
